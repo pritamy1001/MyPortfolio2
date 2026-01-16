@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Flipkart Clone</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #0066ffee;
+}
+
+/* Header */
+header {
+    background: #000000;
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: rgb(6, 43, 102);
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.search-box {
+    width: 40%;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 8px;
+    border-radius: 2px;
+    border: none;
+}
+
+.cart {
+    color: white;
+    font-size: 18px;
+}
+
+/* Navbar */
+nav {
+    background: white;
+    padding: 10px;
+    display: flex;
+    justify-content: space-around;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+/* Products */
+.products {
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.product {
+    background: white;
+    padding: 15px;
+    border-radius: 4px;
+    text-align: center;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.product img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+}
+
+.product h3 {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+.product p {
+    color: rgb(97, 7, 87);
+    font-weight: bold;
+}
+
+.product button {
+    margin-top: 10px;
+    padding: 8px 15px;
+    background: #ff9f00;
+    border: none;
+    cursor: pointer;
+    color: white;
+    border-radius: 3px;
+}
+
+.product button:hover {
+    background: #fb641b;
+}
+
+/* Footer */
+footer {
+    background: #172337;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Flipkart</div>
+    <div class="search-box">
+        <input type="text" placeholder="Search for products">
+    </div>
+    <div class="cart">
+        🛒 Cart (<span id="cartCount">0</span>)
+    </div>
+</header>
+
+<nav>
+    <a href="#">Mobiles</a>
+    <a href="#">Fashion</a>
+    <a href="#">Electronics</a>
+    <a href="#">Home</a>
+    <a href="#">Appliances</a>
+</nav>
+
+<section class="products">
+    <div class="product">
+        <img src="https://rukminim2.flixcart.com/image/416/416/xif0q/mobile/5/u/3/-original-imaghx9q5rvcdghy.jpeg" alt="">
+        <h3>iPhone 14</h3>
+        <p>₹69,999</p>
+        <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://rukminim2.flixcart.com/image/416/416/xif0q/mobile/3/5/u/-original-imagxaqtzmqgtvmk.jpeg" alt="">
+        <h3>Samsung Galaxy S23</h3>
+        <p>₹74,999</p>
+        <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://rukminim2.flixcart.com/image/416/416/xif0q/laptop/2/q/d/-original-imaghzahgetj4pbc.jpeg" alt="">
+        <h3>HP Laptop</h3>
+        <p>₹55,999</p>
+        <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://rukminim2.flixcart.com/image/416/416/xif0q/shoe/u/9/5/8-brd-406-8-birde-black-original-imaggj5n3v8n6z6g.jpeg" alt="">
+        <h3>Sports Shoes</h3>
+        <p>₹1,999</p>
+        <button onclick="addToCart()">Add to Cart</button>
+    </div>
+</section>
+
+<footer>
+    © 2026 Flipkart Clone | For Educational Purpose Only
+</footer>
+
+<script>
+let cartCount = 0;
+
+function addToCart() {
+    cartCount++;
+    document.getElementById("cartCount").innerText = cartCount;
+    alert("Item added to cart!");
+}
+</script>
+
+</body>
+</html>
